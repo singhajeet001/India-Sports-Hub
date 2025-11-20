@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>India Sports Hub</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">India Sports Hub</a>
+      <nav class="main-nav">
+        <a href="#news">News</a>
+        <a href="#scores">Live Scores</a>
+        <a href="#tournaments">Tournaments</a>
+        <a href="#athletes">Athletes</a>
+        <a href="#media">Media</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost">Login</button>
+        <button class="btn btn-primary">Subscribe</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>India Sports Hub</h1>
+          <p class="lead">All things Indian sport — news, live scores, athlete profiles, tournaments and insights.</p>
+          <div class="hero-ctas">
+            <a href="#scores" class="btn btn-primary">Live Scores</a>
+            <a href="#tournaments" class="btn btn-ghost">Tournaments</a>
+          </div>
+          <ul class="quick-links">
+            <li>Cricket</li>
+            <li>Hockey</li>
+            <li>Kabaddi</li>
+            <li>Football</li>
+            <li>Athletics</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="carousel" id="heroCarousel">
+            <!-- JS will populate slides -->
+          </div>
+          <div class="hero-overlay-stats">
+            <div><strong id="upcomingEvent">IPL - CSK vs MI · 19:30</strong></div>
+            <div class="mini-links">
+              <a href="#news">Latest</a> • <a href="#athletes">Athletes</a> • <a href="#media">Videos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LATEST NEWS -->
+    <section id="news" class="section container">
+      <div class="section-header">
+        <h2>Latest Headlines</h2>
+        <a href="#" class="link-muted">See all</a>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <!-- JS will populate news cards -->
+      </div>
+    </section>
+
+    <!-- FEATURED ATHLETES -->
+    <section id="athletes" class="section container">
+      <div class="section-header">
+        <h2>Featured Athlete of the Week</h2>
+        <p class="muted">Profiles, stats and highlights</p>
+      </div>
+      <div class="athlete-list" id="athleteList">
+        <!-- JS will populate athlete cards -->
+      </div>
+    </section>
+
+    <!-- LIVE SCORES & FIXTURES -->
+    <section id="scores" class="section container">
+      <div class="section-header">
+        <h2>Live Scores & Fixtures</h2>
+        <div class="filter-buttons">
+          <button class="chip active" data-sport="cricket">Cricket</button>
+          <button class="chip" data-sport="football">Football</button>
+          <button class="chip" data-sport="kabaddi">Kabaddi</button>
+        </div>
+      </div>
+
+      <div class="scores-grid" id="scoresGrid">
+        <!-- JS will populate live scores -->
+      </div>
+    </section>
+
+    <!-- TOURNAMENTS -->
+    <section id="tournaments" class="section container">
+      <div class="section-header">
+        <h2>Tournaments</h2>
+        <a href="#" class="link-muted">All tournaments</a>
+      </div>
+      <div class="tournament-cards" id="tournamentCards">
+        <!-- JS will populate -->
+      </div>
+    </section>
+
+    <!-- MEDIA / VIDEOS -->
+    <section id="media" class="section container">
+      <div class="section-header">
+        <h2>Trending Videos & Articles</h2>
+      </div>
+      <div class="media-grid" id="mediaGrid">
+        <!-- JS will populate -->
+      </div>
+    </section>
+
+    <!-- STATS SNAPSHOT -->
+    <section class="section container stats-snapshot">
+      <div class="stat">
+        <h3 id="stat1">127</h3>
+        <p>Matches tracked</p>
+      </div>
+      <div class="stat">
+        <h3 id="stat2">85</h3>
+        <p>Athlete profiles</p>
+      </div>
+      <div class="stat">
+        <h3 id="stat3">24</h3>
+        <p>Live feeds</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>India Sports Hub</h4>
+        <p>News, live scores, insights and athlete stories — for Indian sports fans.</p>
+      </div>
+      <div>
+        <h5>Sections</h5>
+        <ul>
+          <li><a href="#news">News</a></li>
+          <li><a href="#scores">Live Scores</a></li>
+          <li><a href="#athletes">Athletes</a></li>
+          <li><a href="#media">Media</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact Us </h5>
+        <p>narayanpandit5252@gmail.com</p>
+      </div>
+    </div>
+    <div class="container copyright">
+      © <span id="year"></span> India Sports Hub — Built with Trust
+    </div>
+  </footer>
+
+  <!-- Athlete Modal -->
+  <div class="modal" id="athleteModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalBody">
+        <!-- JS fills -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/scripts.js" defer></script>
+</body>
+</html>
+
+ 
